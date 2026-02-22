@@ -16,9 +16,7 @@ Comparación entre cuatro implementaciones para encontrar el camino de menor cos
 ### 1. Navegación y mapas — Red de subte de Buenos Aires
 
 Ruta entre **Plaza de Mayo** y **Florida** sobre la red de líneas A, B y C.
-
-Grafo
-![Grafo](photo/ospf_topologia.png)
+![Grafo subte](photo/subte_buenos_aires_grafo_small.png)
 
 ![Navegación y mapas](photo/NAVEGACION-MAPAS.png)
 
@@ -27,6 +25,9 @@ Grafo
 ### 2. Redes de computadoras — Protocolo OSPF
 
 Ruta mínima entre routers **R1 → R7**. Dijkstra elige `R1→R4→R5→R7` (costo 19), la ruta con menos saltos no es la más barata.
+
+Grafo
+![Grafo redes](photo/ospf_topologia.png)
 
 ![Redes de computadoras](photo/REDES-COMPUTADORAS.png)
 
